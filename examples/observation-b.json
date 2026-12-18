@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "qobuz",
+  "provider_id": "synthetic-qobuz-track",
+  "title": "Synthetic Tide",
+  "artists": [
+    "Fixture Ensemble"
+  ],
+  "album": "Synthetic Album",
+  "duration_seconds": 180,
+  "isrc": "USABC2400002",
+  "version": null,
+  "available": true
+}

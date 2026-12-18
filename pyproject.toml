@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling>=1.26,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "music-catalog"
+version = "0.1.0"
+description = "Canonical music identity and evidence-based catalog matching"
+readme = "README.md"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{name = "Resonance Commons contributors"}]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+music-catalog = "music_catalog.cli:main"
+
+[project.urls]
+Repository = "https://github.com/resonance-commons/music-catalog"
+Issues = "https://github.com/resonance-commons/music-catalog/issues"
+
+[dependency-groups]
+dev = ["pytest==8.4.2", "ruff==0.14.10"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/music_catalog"]
+
+[tool.pytest.ini_options]
+addopts = "--strict-config --strict-markers"
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

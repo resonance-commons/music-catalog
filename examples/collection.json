@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "fixture",
+  "collection_id": "demo",
+  "name": "Synthetic collection",
+  "expected_count": 2,
+  "items": [
+    {
+      "position": 1,
+      "track": {
+        "schema_version": "1.0.0",
+        "provider": "fixture",
+        "provider_id": "synthetic-a",
+        "title": "Synthetic Tide",
+        "artists": [
+          "Fixture Ensemble"
+        ],
+        "album": "Synthetic Album",
+        "duration_seconds": 180,
+        "isrc": "FRABC2400001",
+        "version": null,
+        "available": true
+      }
+    },
+    {
+      "position": 2,
+      "track": null
+    }
+  ]
+}
